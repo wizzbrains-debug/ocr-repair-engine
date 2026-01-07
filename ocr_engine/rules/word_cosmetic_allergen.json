@@ -1,0 +1,22 @@
+[
+  {
+    "id": "cos_limonene",
+    "type": "word",
+    "pattern": "limonenc",
+    "replacement": "limonene",
+    "confidence": 0.95,
+    "enabled": true,
+    "domain": "cosmetic",
+    "tag": "allergen"
+  },
+  {
+    "id": "cos_linalool",
+    "type": "word",
+    "pattern": "linal0ol",
+    "replacement": "linalool",
+    "confidence": 0.95,
+    "enabled": true,
+    "domain": "cosmetic",
+    "tag": "allergen"
+  }
+]

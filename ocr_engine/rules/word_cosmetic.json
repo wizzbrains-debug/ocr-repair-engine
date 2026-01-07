@@ -1,0 +1,47 @@
+[
+  {
+    "id": "cos_chlorlde",
+    "type": "word",
+    "pattern": "chlorlde",
+    "replacement": "chloride",
+    "confidence": 0.95,
+    "enabled": true,
+    "domain": "cosmetic"
+  },
+  {
+    "id": "cos_benzoaie",
+    "type": "word",
+    "pattern": "benzoaie",
+    "replacement": "benzoate",
+    "confidence": 0.96,
+    "enabled": true,
+    "domain": "cosmetic"
+  },
+  {
+    "id": "cos_sutfate",
+    "type": "word",
+    "pattern": "sutfate",
+    "replacement": "sulfate",
+    "confidence": 0.94,
+    "enabled": true,
+    "domain": "cosmetic"
+  },
+  {
+    "id": "cos_laurei",
+    "type": "word",
+    "pattern": "laurei",
+    "replacement": "lauryl",
+    "confidence": 0.90,
+    "enabled": true,
+    "domain": "cosmetic"
+  },
+  {
+    "id": "cos_alcoh0l",
+    "type": "word",
+    "pattern": "alc0hol|alcoh0l",
+    "replacement": "alcohol",
+    "confidence": 0.93,
+    "enabled": true,
+    "domain": "cosmetic"
+  }
+]

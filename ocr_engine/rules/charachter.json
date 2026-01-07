@@ -1,0 +1,18 @@
+[
+  {
+    "id": "char_rn_m",
+    "type": "character",
+    "pattern": "rn",
+    "replacement": "m",
+    "confidence": 0.9,
+    "enabled": true
+  },
+  {
+    "id": "char_1_l",
+    "type": "character",
+    "pattern": "1",
+    "replacement": "l",
+    "confidence": 0.85,
+    "enabled": true
+  }
+]

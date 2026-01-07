@@ -1,0 +1,20 @@
+[
+  {
+    "id": "food_sodlum",
+    "type": "word",
+    "pattern": "sodlum",
+    "replacement": "sodium",
+    "confidence": 0.95,
+    "enabled": true,
+    "domain": "food"
+  },
+  {
+    "id": "food_chlorlde",
+    "type": "word",
+    "pattern": "chlorlde",
+    "replacement": "chloride",
+    "confidence": 0.95,
+    "enabled": true,
+    "domain": "food"
+  }
+]

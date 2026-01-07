@@ -1,0 +1,10 @@
+[
+  {
+    "id": "shared_sodlum",
+    "type": "word",
+    "pattern": "sodlum",
+    "replacement": "sodium",
+    "confidence": 0.96,
+    "enabled": true
+  }
+]
